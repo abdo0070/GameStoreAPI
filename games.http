@@ -1,0 +1,12 @@
+
+GET http://localhost:5028/games/2
+###
+GET http://localhost:5028/games
+###
+POST http://localhost:5028/games
+Content-Type: application/json
+
+{
+    "Name":"withcer",
+    "Downloads":30
+}
