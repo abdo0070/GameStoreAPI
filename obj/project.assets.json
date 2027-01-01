@@ -2989,23 +2989,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Mmdou\\.nuget\\packages\\": {},
+    "C:\\Users\\abdalla mmdouh\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Mmdou\\OneDrive\\Desktop\\Projects\\dotnet\\GameStoreAPI\\GameStoreAPI.csproj",
+      "projectUniqueName": "C:\\Users\\abdalla mmdouh\\Desktop\\projects\\GameStoreAPI\\GameStoreAPI.csproj",
       "projectName": "GameStoreAPI",
-      "projectPath": "C:\\Users\\Mmdou\\OneDrive\\Desktop\\Projects\\dotnet\\GameStoreAPI\\GameStoreAPI.csproj",
-      "packagesPath": "C:\\Users\\Mmdou\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Mmdou\\OneDrive\\Desktop\\Projects\\dotnet\\GameStoreAPI\\obj\\",
+      "projectPath": "C:\\Users\\abdalla mmdouh\\Desktop\\projects\\GameStoreAPI\\GameStoreAPI.csproj",
+      "packagesPath": "C:\\Users\\abdalla mmdouh\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\abdalla mmdouh\\Desktop\\projects\\GameStoreAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Mmdou\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\abdalla mmdouh\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -3074,7 +3074,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

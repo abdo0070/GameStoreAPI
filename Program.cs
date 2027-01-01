@@ -1,12 +1,10 @@
-using Microsoft.AspNetCore.Http.HttpResults;
-
 var builder = WebApplication.CreateBuilder(args);
 
-var DbContext = new GameDBContext();
-builder.Services.AddSingleton(DbContext);
+builder.Services.AddScoped<GameDBContext>();
+
 
 
 var app = builder.Build();
-app.CreateGameEndpoints();
 
+app.CreateGameEndpoints();
 app.Run();
